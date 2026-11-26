@@ -1,0 +1,1 @@
+"Bosch Engineering and Business Solutions is developing gesture-based human–machine interaction systems for factory automation. Using accelerometer and gyroscope readings from wearable sensors, a CNN-LSTM model is required to classify human activities such as walking, running, sitting, and standing."
